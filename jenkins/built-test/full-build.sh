@@ -23,8 +23,22 @@ fi
 
 echo "Build type ${system_config} - ${build_type}"
 
-echo source /cvmfs/sphenix.sdcc.bnl.gov/${system_config}/opt/sphenix/core/bin/sphenix_setup.sh -n $build_type;
-source /cvmfs/sphenix.sdcc.bnl.gov/${system_config}/opt/sphenix/core/bin/sphenix_setup.sh -n $build_type;
+if [[ ${build_type} == 'scan' ]]; then
+	echo source /cvmfs/sphenix.sdcc.bnl.gov/${system_config}/opt/sphenix/core/bin/sphenix_setup.sh -n;
+	source /cvmfs/sphenix.sdcc.bnl.gov/${system_config}/opt/sphenix/core/bin/sphenix_setup.sh -n;
+	build_ret=$?;
+else
+	echo source /cvmfs/sphenix.sdcc.bnl.gov/${system_config}/opt/sphenix/core/bin/sphenix_setup.sh -n $build_type;
+	source /cvmfs/sphenix.sdcc.bnl.gov/${system_config}/opt/sphenix/core/bin/sphenix_setup.sh -n $build_type;
+	build_ret=$?;
+fi
+if (( $build_ret != 0 )); then
+	echo "======================================================="
+	echo "Failed env source with return code = ${build_type} ";
+	echo "======================================================="
+	exit $build_ret;
+fi
+
 export HOST=`hostname`; # as build macro seeks $HOST
 
 mkdir -v ${WORKSPACE}/build;
