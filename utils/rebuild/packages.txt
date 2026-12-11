@@ -11,7 +11,6 @@ coresoftware/offline/framework/frog|pinkenburg@bnl.gov
 coresoftware/offline/framework/ffaobjects|pinkenburg@bnl.gov
 coresoftware/offline/framework/ffarawobjects|pinkenburg@bnl.gov
 coresoftware/offline/framework/fun4all|pinkenburg@bnl.gov
-coresoftware/offline/packages/bcolumicount|pinkenburg@bnl.gov
 # uspin needs phool
 coresoftware/offline/packages/uspin|dloom@umich.edu
 # qa utils for data based qa modules
@@ -121,6 +120,7 @@ coresoftware/offline/packages/tpccalib|hugo.pereira-da-costa@cea.fr
 coresoftware/offline/packages/CaloReco|jhuang@bnl.gov
 # trigger needs CaloReco
 coresoftware/offline/packages/trigger|dvp@bnl.gov
+coresoftware/offline/packages/bcolumicount|dillfitz@umich.edu
 # centrality needs trackbase_historic and calotrigger_io
 coresoftware/offline/packages/centrality|dvp@bnl.gov
 coresoftware/simulation/g4simulation/g4centrality|dvp@bnl.gov
