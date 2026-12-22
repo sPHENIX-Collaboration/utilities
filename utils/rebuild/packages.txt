@@ -61,12 +61,13 @@ coresoftware/simulation/g4simulation/g4detectors|pinkenburg@bnl.gov
 coresoftware/simulation/g4simulation/g4ihcal|msar@gsu.edu
 coresoftware/simulation/g4simulation/g4ohcal|msar@gsu.edu
 coresoftware/simulation/g4simulation/g4chimney|Daniel.Lis@colorado.edu
-# rundb needs calo_io
+coresoftware/offline/packages/trackbase|afrawley@fsu.edu
+#TpcConditions needs trackbase
 coresoftware/offline/packages/TpcConditions|tkhemmick@gmail.com
 coresoftware/offline/packages/PHGarfield|tkhemmick@gmail.com
 coresoftware/calibrations/tpc/TpcForwardTransport|chenxi.ma@stonybrook.edu
+# rundb needs calo_io
 coresoftware/offline/database/rundb|egm2153@columbia.edu
-coresoftware/offline/packages/trackbase|afrawley@fsu.edu
 #coresoftware/offline/packages/rawtodst|afrawley@fsu.edu
 # tracking needs g4 detectors for geometry classes
 # mvtx needs trackbase, tracking also needs trackbase_historic for now
